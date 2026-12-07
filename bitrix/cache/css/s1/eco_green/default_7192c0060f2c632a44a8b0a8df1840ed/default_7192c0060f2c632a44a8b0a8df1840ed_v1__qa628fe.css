@@ -1,0 +1,46 @@
+
+
+/* Start:/local/templates/eco_green/components/bitrix/menu/footer/style.css?1698927336463*/
+/*-------------------------------footer-menu--------------------------------------*/
+.footer-menu{
+    padding: 0; 
+    margin: 0;
+}
+.footer-menu li{
+    list-style-type: none;
+    margin-bottom: 15px;
+}
+.footer-menu li a{
+	color: #fff;
+	transition: all .2s ease-in-out;
+    -webkit-transition: all .2s ease-in-out;
+    -moz-transition: all .2s ease-in-out;
+    -o-transition: all .2s ease-in-out;
+}
+.footer-menu li a:hover{
+	color: #79D100;
+}
+
+/* End */
+/* /local/templates/eco_green/components/bitrix/menu/footer/style.css?1698927336463 */
+
+/*
+     FILE ARCHIVED ON 03:34:44 Sep 29, 2026 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 12:42:55 Dec 07, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  captures_list: 0.403
+  exclusion.robots: 0.066
+  exclusion.robots.policy: 0.058
+  esindex: 0.006
+  cdx.remote: 15.578
+  LoadShardBlock: 698.592 (3)
+  PetaboxLoader3.datanode: 364.121 (4)
+  load_resource: 221.291
+  PetaboxLoader3.resolve: 71.166
+*/

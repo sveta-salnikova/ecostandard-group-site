@@ -1,0 +1,309 @@
+
+
+/* Start:/local/templates/eco_green/components/bitrix/news.list/city-choice/style.css?16989273405749*/
+/*-------------------------------city-choice--------------------------------------*/
+
+.city-choice-wrapper{
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%!important;
+    height: 100%!important;
+    background: #fff;
+    z-index: 15;
+    overflow: auto;
+    padding-top: 160px;
+}
+.city-choice__close-block{
+    position: absolute;
+    top: 30px;
+    right: 55px;
+    cursor: pointer;
+    z-index: 10;
+}
+.city-choice{
+    /*position: absolute;
+    top: 160px;
+    left: 0;
+    right: 0;*/
+}
+.city-choice__city-list{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    padding-left: 0;
+    margin: 0;
+}
+.city-choice__city-list li{
+    list-style-type: none;
+    width: 20%;
+    margin-bottom: 5px;
+    cursor: pointer;
+
+    font-size: 16px;
+}
+
+.city-choice__city-list li span{color: #000;}
+.city-choice__city-list li.active span {
+    color: #8FDD24;
+    font-weight: bold;
+}
+
+.city-choice__city-map{position: relative;}
+.city-choice__city-pointer{
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: #8FDD24;
+    border-radius: 50%;
+    transition: all .4s ease-in-out;
+    -webkit-transition: all .4s ease-in-out;
+    -moz-transition: all .4s ease-in-out;
+    -o-transition: all .4s ease-in-out;
+}
+
+/*#googlePlace{}
+#googlePlace form{position: relative;}
+#googlePlace form:before{
+    content: "";
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    left: 15px;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    background: url(../../../../../../images/icons/search-icon-in-input.svg) no-repeat;
+}
+#googlePlace #searchCity{
+    height: 50px;
+    width: 100%;
+    max-width: 270px;
+    padding: 0px 20px 0 50px;
+    border: none;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+    font-size: 14px;
+    color: #000;
+}
+#googlePlace #searchCity:focus {
+    outline: none;
+}*/
+
+/*#googlePlace #searchCity.error{outline: red auto 5px;}
+#googlePlace button{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    top: 0;
+    right: 0;
+    background: #8FDD24;
+    border: none;
+    padding: 0;
+}
+#googlePlace button img{position: relative;right: 3px;}*/
+/*#cityAutocomplete {
+    display: none;
+    position: absolute;
+    width: 270px!important;
+    height: auto!important;
+    margin: 0 0 0 35px;
+    padding: 15px;
+    
+    color: #878787;
+    font-size: 14px;
+    z-index: 1;
+}
+#cityAutocomplete.active {display: block;}
+#cityAutocomplete li{list-style-type: none;cursor: pointer;}
+#cityAutocomplete span{font-weight: 600;}*/
+
+@media (max-width: 1499px) {
+    .city-choice-wrapper {
+        padding-top: 120px;
+    }
+
+    .city-choice__city-list li {
+        width: 25%;
+    }
+}
+
+@media (max-width: 1199px) {
+    .city-choice-wrapper {
+        padding-top: 100px;
+    }
+
+    .city-choice__city-list li {
+        width: 33%;
+    }
+}
+
+@media (max-width: 767px) {
+    .city-choice h2{
+        margin-right: 35px;
+    }
+
+    .city-choice__close-block {
+        top: 30px;
+        right: 30px;
+    }
+    .city-choice__close-block svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .city-choice-wrapper {
+        padding-top: 55px;
+    }
+
+    .city-choice__city-list-wrap {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+    .city-choice__city-list li {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    #cityAutocomplete {
+        margin: 0;
+        background: #FFF;
+        box-shadow: 5px 15px 40px rgba(0, 0, 0, 0.05);
+    }
+
+    .city-choice__city-map-wrap {
+        display: none;
+    }
+    
+}
+
+
+
+.confirmation-position {
+    position: absolute;
+    top: 100px;
+    right: 60px;
+
+    width: 300px;
+    padding: 35px 20px; 
+    background: #F4F4F4;
+    border-radius: 10px;
+    z-index: 10;/*9999999999*/
+}
+.confirmation-position__title {
+    margin-bottom: 35px;
+
+    color: #000000;
+    font-size: 30px;
+    line-height: 36px;
+}
+
+.confirmation-position__city {
+    white-space: nowrap;
+}
+
+.confirmation-position__buttons {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.confirmation-position__button {
+    display: flex;
+    align-items: center;
+    height: 50px;
+    padding: 0 30px;
+    border-radius: 25px;
+    box-shadow: 5px 25px 40px rgba(0, 0, 0, 0.05);
+    cursor: pointer;
+}
+.confirmation-position__button_yes{
+    background: #8FDD24;
+    color: #FFFFFF;
+}
+.confirmation-position__button_no{
+    background: #FFFFFF;
+    color: #000000;
+}
+
+
+@media (max-width: 1499px){
+    .confirmation-position {
+        top: 70px;
+        right: 70px;
+
+        width: 275px;
+        padding: 25px 20px;
+    }
+    .confirmation-position__title {
+        margin-bottom: 25px;
+
+        font-size: 20px;
+        line-height: 24px;
+    }
+    .confirmation-position__button {
+        height: 40px;
+    }
+}
+
+@media (max-width: 1199px){
+    .confirmation-position {
+        top: 70px;
+        right: 30px;
+    }
+}
+
+@media (max-width: 767px){
+    .confirmation-position {
+        position: fixed;
+        top: unset;
+        right: unset;
+        bottom: 0;
+        left: 50%;
+        transform: translate(-50%, 0);
+
+        width: 325px;
+        padding: 25px 40px;
+        border-radius: 10px 10px 0px 0px;
+    }
+}
+
+@media (max-width: 350px) {
+    .confirmation-position {
+        width: 275px;
+        padding: 20px;
+    }
+    .confirmation-position__title {
+        margin-bottom: 20px;
+
+        font-size: 14px;
+        line-height: 17px;
+    }
+    .confirmation-position__button {
+        padding: 0 25px;
+    }
+}
+
+
+/* End */
+/* /local/templates/eco_green/components/bitrix/news.list/city-choice/style.css?16989273405749 */
+
+/*
+     FILE ARCHIVED ON 03:34:43 Sep 29, 2026 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 12:42:59 Dec 07, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  captures_list: 0.722
+  exclusion.robots: 0.122
+  exclusion.robots.policy: 0.109
+  esindex: 0.009
+  cdx.remote: 11.035
+  LoadShardBlock: 772.553 (3)
+  PetaboxLoader3.datanode: 185.807 (4)
+  PetaboxLoader3.resolve: 86.488 (2)
+  load_resource: 152.607
+*/
